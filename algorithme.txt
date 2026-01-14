@@ -1,0 +1,36 @@
+ALGORITHME analyse_phrase
+
+VAR
+c : CARACTERE
+longueur : ENTIER ← 0
+mots : ENTIER ← 1
+voyelles : ENTIER ← 0
+
+DEBUT
+
+    Lire(c)
+
+    TANT QUE (c ≠ '.') FAIRE
+
+        longueur ← longueur + 1
+
+        SI (c = ' ') ALORS
+            mots ← mots + 1
+        FINSI
+
+        SI (c = 'a' OU c = 'e' OU c = 'i' OU 
+            c = 'o' OU c = 'u' OU c = 'y' OU
+            c = 'A' OU c = 'E' OU c = 'I' OU 
+            c = 'O' OU c = 'U' OU c = 'Y') ALORS
+            voyelles ← voyelles + 1
+        FINSI
+
+        Lire(c)
+
+    FIN_TANT_QUE
+
+    Ecrire("Longueur : ", longueur)
+    Ecrire("Nombre de mots : ", mots)
+    Ecrire("Nombre de voyelles : ", voyelles)
+
+FIN
